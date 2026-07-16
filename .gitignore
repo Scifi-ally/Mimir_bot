@@ -1,0 +1,66 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+dist/
+build/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Database
+/drizzle/
+
+# Compiled JS artifacts (alongside TS source)
+backend/src/**/*.js
+
+# Build outputs
+backend/dist/
+frontend/dist/
+
+# Temporary files
+*.tmp
+.cache/
+
+# Portable environment
+.portable/
+.codex-logs/
+*.pid
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Internal scripts
+scripts/*.generated.*
+dev-notes/
+
+# Generated and test artifacts
+backend/eslint_backend.json
+frontend/eslint_frontend.json
+frontend/playwright-report/
+frontend/test-results/
+backend/NSE.json.gz
+backend/complete.csv.gz
+
+# AI Agent Configuration
+.agents/
+backend/mimir.db
